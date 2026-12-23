@@ -1,0 +1,11 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "about": ""
+  },
+  "cart": {
+    "items": "{count} articulos",
+    "total": "Total: {amount",
+    "empty": "TODO translate"
+  }
+}
